@@ -1,0 +1,501 @@
+incident_id,year,victim_industry,attack_vector,records_lost
+Valor Partners,2010,finance,insider threat,139548
+Summit Services,2010,retail,phishing,1107
+Blue Corp,2010,retail,ransomware,187990
+Keller Systems,2010,healthcare,hacked,49355
+First Inc,2010,insurance,lost device,41201
+Quest LLC,2010,healthcare,lost device,1102
+Metro Inc,2011,healthcare,web app exploit,57716
+Quest LLC,2011,tech,hacked,1926
+Keller Systems,2012,tech,poor security,218524
+Blue Systems,2012,healthcare,hacked,111215
+Metro LLC,2012,transportation,misconfiguration,26726
+First Network,2012,finance,misconfiguration,992095
+Harbor Network,2012,web services,web app exploit,500
+Xcel LLC,2012,web services,phishing,73583
+Orbit Solutions,2012,web services,physical theft,699
+Keller Solutions,2012,finance,web app exploit,23213
+Lumen Services,2013,finance,insider threat,29412
+Peak Inc,2013,web services,phishing,575904
+Peak Group,2013,legal,phishing,3655
+First Corp,2013,healthcare,insider threat,28118
+Riva Financial,2013,education,poor security,2702
+Xcel Inc,2013,tech,physical theft,24056
+Blue Solutions,2013,healthcare,misconfiguration,6422
+Yale Solutions,2013,web services,hacked,833872
+Quest Systems,2013,tech,poor security,674400
+Terra Group,2014,tech,web app exploit,38896
+Union LLC,2014,insurance,insider threat,398426
+Lumen Network,2014,healthcare,insider threat,500
+Terra LLC,2014,legal,physical theft,500
+Terra Inc,2014,finance,phishing,537219
+Inova Partners,2014,manufacturing,ransomware,85510
+Peak Financial,2014,tech,hacked,1973
+Summit LLC,2014,web services,misconfiguration,3234
+Apex LLC,2014,tech,misconfiguration,500
+Apex Health,2014,education,poor security,105257
+West Partners,2014,education,phishing,95874
+Valor Partners,2014,tech,misconfiguration,9846
+Xcel Financial,2014,government,hacked,22730
+Global Solutions,2014,social networking,poor security,43990
+Terra Services,2014,healthcare,lost device,29754
+Core LLC,2015,finance,third party,54398
+Lumen Network,2015,government,physical theft,6963
+Union Health,2015,web services,hacked,546
+Acme Group,2015,government,phishing,142662
+Global Technologies,2015,finance,insider threat,4301
+Bright Financial,2015,insurance,insider threat,335733660
+Keller Partners,2015,healthcare,web app exploit,16533
+Apex Corp,2015,finance,phishing,6718
+Acme Services,2015,government,misconfiguration,398909
+Orbit Services,2015,energy,physical theft,941
+Cedar Network,2015,healthcare,insider threat,36230
+Keller Partners,2015,education,third party,26225
+Jade Partners,2015,education,poor security,195009
+Blue Health,2015,finance,insider threat,244859
+Core Services,2015,tech,lost device,28076
+Metro Inc,2015,finance,poor security,184241
+Quest Health,2015,healthcare,ransomware,1647
+Metro LLC,2015,social networking,poor security,56344
+Prime Group,2015,healthcare,lost device,150029
+Quest Network,2016,social networking,hacked,168073
+Xcel Group,2016,tech,poor security,1141703
+Xcel LLC,2016,retail,phishing,4893
+West Technologies,2016,retail,hacked,859513
+Peak Inc,2016,retail,poor security,10167
+Global Partners,2016,web services,misconfiguration,500
+Summit Partners,2016,government,hacked,4922
+Inova Network,2016,tech,misconfiguration,4643
+Metro Financial,2016,healthcare,insider threat,18164
+Keller Health,2016,social networking,phishing,32079
+Zenith Network,2016,education,phishing,2796
+Inova Inc,2016,finance,hacked,4052
+Nova LLC,2016,healthcare,hacked,1851
+Union Inc,2016,education,hacked,1547
+Zenith Technologies,2016,government,misconfiguration,486280
+Union Services,2016,healthcare,phishing,1526
+Metro Inc,2016,finance,poor security,589
+Union Systems,2016,web services,web app exploit,57535
+Keller Solutions,2016,retail,ransomware,2848
+Riva Group,2016,retail,web app exploit,79827
+Union Technologies,2016,healthcare,hacked,47960
+Terra Solutions,2016,finance,hacked,1385
+Bright Services,2016,healthcare,poor security,11231
+Lumen Solutions,2016,retail,third party,5400
+Delta Technologies,2017,tech,hacked,107451
+Quest LLC,2017,education,ransomware,37617
+Jade Solutions,2017,finance,third party,6283
+Harbor Corp,2017,insurance,hacked,5858
+Riva Network,2017,tech,misconfiguration,2275
+Orbit Financial,2017,manufacturing,third party,8410
+Delta Inc,2017,finance,insider threat,5206
+Union Health,2017,finance,hacked,46179
+First Systems,2017,finance,lost device,3754
+First Group,2017,healthcare,insider threat,81214
+Keller Corp,2017,retail,third party,1773298
+Metro Health,2017,retail,web app exploit,383485
+Keller Technologies,2017,social networking,physical theft,2144993
+Harbor Network,2017,healthcare,ransomware,500
+Valor Group,2017,tech,poor security,13847
+Nova Group,2017,healthcare,ransomware,20297
+Delta Partners,2017,healthcare,insider threat,13286
+Nova Systems,2017,retail,web app exploit,52002
+Acme Solutions,2018,tech,lost device,89497
+West Systems,2018,finance,hacked,2337134
+Riva Technologies,2018,finance,insider threat,1120
+Cedar Corp,2018,tech,poor security,51760
+Terra Network,2018,tech,poor security,2459490
+Blue Network,2018,retail,third party,13617
+First Technologies,2018,tech,web app exploit,309528
+Orbit Systems,2018,legal,physical theft,5850
+Quest Network,2018,finance,lost device,3034
+Yale Corp,2018,education,ransomware,2919
+Delta Services,2018,healthcare,insider threat,522969
+Valor LLC,2018,healthcare,lost device,20195
+Delta Solutions,2018,tech,insider threat,22754
+Blue Systems,2018,social networking,ransomware,2584
+Cedar Health,2018,retail,phishing,500
+Yale Network,2018,insurance,ransomware,886232
+Yale Financial,2018,healthcare,lost device,101639
+Terra Group,2018,insurance,hacked,40332
+Apex Group,2018,tech,hacked,48320
+Summit Corp,2018,tech,phishing,252423
+Global Solutions,2018,social networking,poor security,5381
+Yale Inc,2018,insurance,insider threat,5847
+Zenith Health,2018,tech,poor security,28257
+Xcel Solutions,2018,healthcare,lost device,1345692
+Blue Partners,2018,healthcare,ransomware,500
+Delta Financial,2018,tech,web app exploit,361832
+Prime Systems,2018,web services,phishing,155524
+Riva Health,2018,healthcare,ransomware,20905
+Keller LLC,2018,retail,third party,694
+Nova Financial,2018,government,phishing,97527
+Zenith Systems,2019,web services,hacked,2918
+West Partners,2019,healthcare,insider threat,60130
+Terra LLC,2019,healthcare,web app exploit,8078
+Global Solutions,2019,government,misconfiguration,51682
+Peak Financial,2019,retail,web app exploit,629
+Union Inc,2019,retail,web app exploit,71904
+Orbit Systems,2019,healthcare,ransomware,16496
+Riva Technologies,2019,finance,web app exploit,36031
+Summit Systems,2019,education,insider threat,1095
+Acme Financial,2019,social networking,hacked,47488
+Xcel LLC,2019,insurance,ransomware,39345
+Quest Partners,2019,government,insider threat,1781
+Delta LLC,2019,legal,physical theft,47919
+Keller Partners,2019,retail,lost device,55077
+Keller Technologies,2019,government,misconfiguration,18831
+Acme Inc,2019,government,lost device,50105
+Yale Group,2019,healthcare,hacked,79472
+Xcel Financial,2019,finance,web app exploit,26622
+Summit Network,2019,web services,hacked,46279
+Valor Financial,2019,tech,insider threat,3692
+Nova Group,2019,healthcare,lost device,5346
+Delta Inc,2019,healthcare,insider threat,7331
+Jade Partners,2019,tech,web app exploit,1893
+Cedar Services,2019,manufacturing,web app exploit,29254
+Union Health,2019,retail,hacked,662
+Nova Systems,2019,web services,hacked,999
+Core Technologies,2019,finance,hacked,46810
+Union Partners,2019,healthcare,insider threat,7695
+Eagle Financial,2019,tech,poor security,242359
+Valor Health,2019,healthcare,lost device,376590
+Riva Partners,2019,legal,ransomware,239870
+Terra Group,2019,government,ransomware,173432
+Valor Systems,2019,finance,phishing,22317
+First Health,2019,education,phishing,22309
+Bright Services,2019,social networking,ransomware,15429
+Lumen Partners,2019,web services,lost device,500
+Riva Health,2020,retail,insider threat,12525
+Summit Financial,2020,tech,misconfiguration,5647
+First Technologies,2020,retail,ransomware,37129
+Valor Technologies,2020,healthcare,misconfiguration,15997
+Nova Services,2020,government,lost device,12266
+Acme Group,2020,finance,web app exploit,12918
+Yale Services,2020,healthcare,ransomware,1796
+Lumen Network,2020,insurance,web app exploit,5429
+Bright Services,2020,retail,hacked,1264
+Yale Health,2020,manufacturing,lost device,3037
+Peak Health,2020,insurance,hacked,217185
+Orbit Solutions,2020,insurance,insider threat,18359
+Apex Solutions,2020,education,phishing,27381
+Quest Health,2020,finance,insider threat,27705
+West Network,2020,healthcare,insider threat,1818705
+Lumen Solutions,2020,tech,physical theft,291024
+Peak Network,2020,healthcare,physical theft,2699
+Eagle LLC,2020,social networking,poor security,15071
+Summit Corp,2020,finance,insider threat,3896
+Bright Financial,2020,finance,poor security,11926
+Union Group,2020,government,misconfiguration,9709
+Lumen Network,2020,retail,physical theft,567
+Bright Group,2020,education,insider threat,703
+Terra LLC,2020,healthcare,lost device,91787
+Metro Services,2020,social networking,lost device,649969
+Xcel Solutions,2020,tech,insider threat,1161290
+Bright Technologies,2020,education,lost device,20613
+Global Solutions,2020,healthcare,ransomware,39365
+Zenith Financial,2020,retail,third party,22597
+Jade Technologies,2020,social networking,poor security,1185
+Metro LLC,2020,web services,misconfiguration,6545
+Acme Services,2020,healthcare,third party,3683
+Apex Corp,2020,finance,poor security,1143
+Keller Solutions,2020,government,poor security,2337
+Zenith LLC,2020,energy,hacked,37607
+Valor Financial,2020,finance,insider threat,5518
+Bright Health,2021,tech,poor security,992329
+Core Partners,2021,tech,physical theft,644
+Blue Corp,2021,tech,poor security,26077
+Harbor Financial,2021,healthcare,ransomware,1064355
+Blue Health,2021,retail,web app exploit,3805164
+First Solutions,2021,tech,web app exploit,2993077
+Acme Group,2021,social networking,hacked,26508
+West Services,2021,education,ransomware,19170
+Eagle Corp,2021,finance,insider threat,2830
+Peak Group,2021,government,misconfiguration,45829
+Bright Systems,2021,healthcare,lost device,671443
+Yale Partners,2021,government,phishing,1323
+Jade Services,2021,tech,web app exploit,537235
+Quest Group,2021,healthcare,lost device,844
+Jade LLC,2021,hospitality,phishing,117498
+Bright Technologies,2021,social networking,misconfiguration,2398675
+Nova Health,2021,retail,web app exploit,5047
+Summit Corp,2021,education,poor security,11714
+Nova Partners,2021,social networking,third party,973
+Bright Financial,2021,tech,web app exploit,616
+West Group,2021,government,misconfiguration,5254037
+Zenith Technologies,2021,tech,hacked,3189
+Lumen Network,2021,healthcare,ransomware,828903
+Valor Financial,2021,web services,third party,38570
+Yale Network,2021,retail,phishing,640
+Xcel Services,2021,healthcare,physical theft,12782
+Nova Inc,2021,healthcare,hacked,2772
+Valor Group,2021,healthcare,misconfiguration,101308
+Global Network,2021,retail,misconfiguration,10703
+Keller Technologies,2021,social networking,misconfiguration,1701
+Cedar Partners,2021,finance,insider threat,2417
+Harbor LLC,2021,retail,misconfiguration,12598
+Quest Systems,2021,web services,lost device,41934
+Yale Financial,2021,energy,misconfiguration,18285
+Xcel Systems,2021,finance,phishing,52371
+Terra Solutions,2021,healthcare,insider threat,168345
+Summit Financial,2021,tech,misconfiguration,187399
+West Technologies,2021,finance,web app exploit,6256
+Harbor Group,2021,education,poor security,71968
+Harbor Health,2021,web services,poor security,734529
+West Corp,2021,tech,hacked,3642
+Union Corp,2021,retail,hacked,122473
+Quest Network,2021,tech,hacked,18397
+Harbor Corp,2021,government,hacked,1030022
+Prime Technologies,2021,insurance,insider threat,500
+Keller LLC,2022,web services,hacked,500
+Peak Solutions,2022,hospitality,third party,167932
+Union Technologies,2022,finance,physical theft,270717
+Union Systems,2022,insurance,insider threat,50420
+Global Financial,2022,education,web app exploit,10375
+Quest Financial,2022,retail,phishing,1495324
+Valor Inc,2022,education,hacked,6915
+Valor Solutions,2022,tech,web app exploit,1488
+Yale LLC,2022,finance,phishing,27029
+Lumen Services,2022,healthcare,insider threat,7178825
+Core Financial,2022,tech,misconfiguration,112249
+Acme Partners,2022,manufacturing,insider threat,1514
+Eagle Systems,2022,web services,lost device,40636
+West Technologies,2022,insurance,phishing,2267
+Union Corp,2022,healthcare,lost device,5262617
+Xcel Inc,2022,healthcare,ransomware,14717
+Valor Network,2022,retail,misconfiguration,60483
+Xcel Financial,2022,government,lost device,500
+Bright Health,2022,healthcare,hacked,3108
+Acme LLC,2022,healthcare,ransomware,18980
+West LLC,2022,legal,phishing,60624
+Zenith Partners,2022,social networking,web app exploit,77844
+Bright Solutions,2022,insurance,ransomware,500
+Global Network,2022,healthcare,physical theft,33960
+Peak Health,2022,healthcare,insider threat,121161
+West Services,2022,finance,hacked,14767
+Cedar Network,2022,retail,third party,6784
+Yale Systems,2022,web services,physical theft,174199
+Lumen Financial,2022,web services,lost device,1016470
+Inova Health,2022,government,phishing,42304
+Zenith Group,2022,healthcare,lost device,171915
+Core Corp,2022,tech,phishing,13091
+Peak Partners,2022,finance,third party,53773
+Summit Partners,2022,education,physical theft,4558861
+Riva Technologies,2022,social networking,web app exploit,4912
+Peak Partners,2022,education,misconfiguration,104519
+Nova Technologies,2022,healthcare,web app exploit,6816
+Metro LLC,2022,finance,web app exploit,34834
+Nova Technologies,2022,tech,ransomware,808699
+Valor LLC,2022,finance,phishing,157583
+Yale Services,2022,healthcare,hacked,2525582
+Lumen Group,2022,social networking,phishing,811
+Riva Corp,2022,manufacturing,hacked,11818
+Orbit LLC,2022,retail,misconfiguration,146351
+Terra Health,2022,social networking,hacked,500
+Riva Systems,2022,finance,insider threat,16855
+West Corp,2022,government,misconfiguration,3830
+West Corp,2022,manufacturing,insider threat,500
+Global Partners,2022,insurance,phishing,10014
+Union Financial,2022,social networking,phishing,330257
+Keller Group,2022,insurance,insider threat,306969
+Global Health,2022,insurance,ransomware,2112
+Zenith Partners,2022,healthcare,ransomware,11820
+Prime Inc,2022,government,phishing,249927
+Apex Health,2022,web services,hacked,21591
+Apex Inc,2022,tech,misconfiguration,890786
+Yale Partners,2022,insurance,hacked,625
+Core Technologies,2023,healthcare,ransomware,15589
+Quest Health,2023,manufacturing,phishing,2467
+Lumen Partners,2023,social networking,poor security,500
+Yale Health,2023,healthcare,ransomware,79824
+Inova Financial,2023,healthcare,physical theft,4319
+Blue Solutions,2023,healthcare,ransomware,4684923
+Acme LLC,2023,web services,poor security,2170
+Quest Financial,2023,insurance,hacked,7213
+Harbor Technologies,2023,retail,web app exploit,19784768
+Global Systems,2023,government,hacked,76250
+Global Partners,2023,transportation,physical theft,1750
+Terra Solutions,2023,legal,phishing,48506192
+Prime Group,2023,healthcare,insider threat,50553
+Apex Health,2023,social networking,hacked,9862
+Blue Solutions,2023,tech,ransomware,104851
+Orbit Inc,2023,hospitality,web app exploit,131268
+Orbit Corp,2023,legal,lost device,191834
+Delta Partners,2023,government,third party,24684
+Valor LLC,2023,tech,misconfiguration,5221
+Blue Services,2023,retail,poor security,36631
+Orbit Inc,2023,healthcare,insider threat,4374
+Nova Financial,2023,healthcare,insider threat,16541
+Summit Corp,2023,healthcare,insider threat,6564
+Delta Network,2023,healthcare,ransomware,880627
+Acme Technologies,2023,finance,phishing,248106
+West Network,2023,legal,insider threat,3808
+Peak Inc,2023,finance,hacked,500
+Apex Partners,2023,finance,insider threat,93096
+Nova Corp,2023,government,physical theft,4023
+Valor Inc,2023,manufacturing,phishing,75342
+Metro Technologies,2023,tech,hacked,500
+Terra Solutions,2023,healthcare,hacked,34946
+Harbor LLC,2023,tech,poor security,1100867
+Quest Corp,2023,social networking,insider threat,500
+Nova Financial,2023,web services,ransomware,12253
+Valor Solutions,2023,social networking,third party,2101
+Quest Network,2023,healthcare,misconfiguration,30541
+Apex LLC,2023,retail,insider threat,61818
+First Health,2023,government,lost device,403490
+Orbit Inc,2023,finance,hacked,69930
+Eagle Systems,2023,education,phishing,2865
+Jade LLC,2023,government,web app exploit,123668
+First Services,2023,healthcare,lost device,237057
+Core Services,2023,social networking,poor security,343499
+Apex Partners,2023,tech,misconfiguration,4118370
+Union Services,2023,tech,poor security,1058
+Jade Services,2023,retail,insider threat,49534
+Global Inc,2023,retail,hacked,115303
+Blue Technologies,2023,education,ransomware,2784
+Xcel Health,2023,tech,poor security,110573
+Summit Solutions,2023,web services,poor security,37840
+Lumen Solutions,2023,government,phishing,199605
+Quest Inc,2023,education,ransomware,6811
+First Partners,2023,finance,web app exploit,54365
+Riva Technologies,2023,education,ransomware,6647
+Orbit LLC,2023,finance,lost device,289960
+Nova Solutions,2023,government,phishing,335164
+Prime Inc,2024,social networking,third party,500
+Eagle Network,2024,finance,hacked,12266
+Xcel Corp,2024,retail,third party,13686
+Quest Financial,2024,education,lost device,942124
+Cedar Systems,2024,finance,hacked,25866
+Global Services,2024,web services,misconfiguration,3547
+Valor Inc,2024,tech,web app exploit,3190
+Blue Systems,2024,healthcare,ransomware,6875
+First Health,2024,manufacturing,phishing,44465
+Global Solutions,2024,retail,third party,21003
+Orbit Services,2024,retail,third party,21030
+Core Group,2024,legal,lost device,652
+First Solutions,2024,retail,web app exploit,23418
+Jade Solutions,2024,tech,hacked,76496
+Global Inc,2024,social networking,physical theft,86486
+Yale Group,2024,finance,lost device,106305
+Cedar Partners,2024,education,hacked,608
+Xcel Services,2024,education,ransomware,997
+Summit Inc,2024,finance,phishing,168348
+Keller Technologies,2024,web services,phishing,1015
+Cedar Health,2024,healthcare,hacked,578305
+Apex Corp,2024,healthcare,hacked,20139
+Inova Systems,2024,education,hacked,113707
+Nova Health,2024,education,insider threat,42180
+Valor Systems,2024,finance,phishing,1559
+Xcel LLC,2024,education,phishing,1873
+Xcel Systems,2024,education,poor security,9350
+Delta Corp,2024,government,misconfiguration,2964
+Global LLC,2024,healthcare,ransomware,34079
+Orbit Financial,2024,retail,web app exploit,25605
+Cedar Partners,2024,retail,third party,4436562
+West Solutions,2024,education,third party,8264
+Metro Partners,2024,social networking,poor security,53786
+Global Systems,2024,healthcare,hacked,6028
+Harbor Technologies,2024,finance,insider threat,10408207
+Zenith LLC,2024,education,physical theft,105964
+Core Technologies,2024,retail,lost device,252155
+Riva Partners,2024,healthcare,insider threat,11074
+Global Financial,2024,finance,web app exploit,420248
+Metro Services,2024,finance,web app exploit,79705
+Nova LLC,2024,energy,phishing,1474
+Quest Corp,2024,government,hacked,2651
+Orbit Systems,2024,government,phishing,25476
+Bright Network,2024,government,physical theft,9544
+Peak Technologies,2024,manufacturing,ransomware,3390
+Delta Health,2024,government,phishing,500
+Peak LLC,2024,retail,web app exploit,4922
+Bright Services,2024,tech,hacked,420097
+Orbit Technologies,2024,social networking,poor security,26076
+Nova Inc,2024,social networking,poor security,4211
+West Partners,2024,healthcare,ransomware,185550
+Summit Partners,2024,social networking,web app exploit,122409
+Acme Partners,2024,retail,lost device,29065
+Harbor Health,2024,retail,hacked,53877
+Terra LLC,2024,tech,third party,79575
+Summit Corp,2024,tech,poor security,66806
+Prime Technologies,2024,government,insider threat,239187
+Delta Solutions,2024,finance,insider threat,4390
+Peak Financial,2024,healthcare,insider threat,500
+Zenith Systems,2024,energy,lost device,2020
+Riva Solutions,2025,healthcare,insider threat,6769
+Prime Technologies,2025,tech,third party,84734
+Zenith Corp,2025,healthcare,physical theft,49523
+Eagle Health,2025,finance,hacked,4054
+Nova Inc,2025,education,web app exploit,11365
+Inova Services,2025,finance,ransomware,3346
+Orbit Inc,2025,legal,hacked,978
+Inova Technologies,2025,web services,poor security,32348
+Orbit Solutions,2025,web services,web app exploit,35106
+Summit Solutions,2025,tech,web app exploit,61841
+First Group,2025,manufacturing,third party,2819
+Nova Solutions,2025,government,web app exploit,40506
+Apex Partners,2025,web services,web app exploit,6202
+Blue Partners,2025,government,third party,21362
+Summit LLC,2025,healthcare,insider threat,15250
+First Corp,2025,healthcare,lost device,26144
+Valor Inc,2025,healthcare,misconfiguration,2211
+Zenith Financial,2025,finance,insider threat,500
+Acme LLC,2025,manufacturing,hacked,12718
+Blue Technologies,2025,web services,hacked,28070
+Acme Services,2025,energy,insider threat,144326
+Keller Financial,2025,healthcare,insider threat,3301
+Cedar Services,2025,web services,misconfiguration,1061120
+Inova Health,2025,tech,poor security,159146
+Summit Technologies,2025,social networking,poor security,95524
+West Corp,2025,retail,lost device,10140
+Nova Inc,2025,retail,hacked,15909
+Nova Network,2025,manufacturing,misconfiguration,500
+Keller Group,2025,retail,phishing,5019
+Xcel LLC,2025,healthcare,hacked,208772
+Valor Partners,2025,energy,hacked,159397
+Peak Solutions,2025,government,misconfiguration,4794385
+Quest Technologies,2025,manufacturing,phishing,80689
+Harbor Network,2025,healthcare,lost device,16782
+Yale Partners,2025,retail,phishing,2330
+West Group,2025,retail,hacked,29534
+West Corp,2025,legal,phishing,8406
+Cedar Systems,2025,education,misconfiguration,2383
+Apex Services,2025,tech,poor security,5917
+Blue Group,2025,finance,phishing,77661
+West Network,2025,web services,poor security,17627
+Blue Systems,2025,healthcare,phishing,171982
+Valor LLC,2025,tech,insider threat,72011
+Prime Health,2025,manufacturing,hacked,1304105
+Prime Inc,2025,tech,lost device,24771
+Harbor LLC,2025,finance,physical theft,7149
+Prime LLC,2025,education,ransomware,811
+Harbor Technologies,2025,education,poor security,6095
+Quest Solutions,2025,government,misconfiguration,130488
+Acme Solutions,2025,finance,phishing,12677
+Jade Solutions,2025,education,hacked,102274
+Terra Health,2025,social networking,physical theft,2557
+First Services,2025,healthcare,web app exploit,3324
+First Partners,2025,tech,hacked,10430
+Global LLC,2025,manufacturing,ransomware,500
+Global Partners,2025,finance,third party,1655
+Core Solutions,2025,retail,third party,21295
+Blue Inc,2025,finance,insider threat,1565
+Quest LLC,2025,social networking,poor security,172191
+Eagle Solutions,2025,healthcare,ransomware,1040
+Lumen Financial,2025,legal,phishing,16633
+Quest Solutions,2025,finance,hacked,152754
+Delta Systems,2025,government,misconfiguration,500
+Union Technologies,2025,energy,phishing,500
+Nova Inc,2025,government,insider threat,795
+Xcel Solutions,2025,social networking,third party,1239
+Xcel LLC,2025,retail,hacked,4906
+Inova Partners,2025,retail,third party,10622
+Summit Group,2025,education,lost device,2259593
+West Inc,2025,government,phishing,146887
+West Financial,2025,insurance,phishing,120450
+Apex Group,2025,retail,web app exploit,12184
+Lumen Group,2025,education,phishing,310537
+Core Systems,2025,healthcare,ransomware,653828
+West Solutions,2025,tech,poor security,132436
+Riva Solutions,2025,tech,web app exploit,1291789
+Prime Group,2025,healthcare,insider threat,33806
+Riva Network,2025,finance,web app exploit,225979
